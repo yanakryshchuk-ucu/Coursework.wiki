@@ -50,7 +50,7 @@
 ***get_item_as_described_rate()
 
 ===Реалізація необхідних елементів програми для вирішення проблеми===
-Модулі програми містяться в окремому репозитарії [[https://github.com/yana-miia/ali_analyzer|ali_analyzer]], який був створений для організації спільної роботи над проектом.
+Модулі програми містяться в окремому репозитарії [[ali_analyzer|https://github.com/yana-miia/ali_analyzer]], який був створений для організації спільної роботи над проектом.
 ----
 Діаграма класів:
 [[https://github.com/yanakryshchuk-ucu/Coursework/blob/master/diagram.png|diagram.png]]
