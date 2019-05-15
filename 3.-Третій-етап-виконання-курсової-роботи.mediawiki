@@ -53,4 +53,5 @@
 Модулі програми містяться в окремому репозитарії [[ali_analyzer|https://github.com/yana-miia/ali_analyzer]], який був створений для організації спільної роботи над проектом.
 ----
 Діаграма класів:
-[[https://github.com/yanakryshchuk-ucu/Coursework/blob/master/diagram.png|diagram.png]]
+
+[[https://github.com/yanakryshchuk-ucu/Coursework/blob/master/diagram.png]]
