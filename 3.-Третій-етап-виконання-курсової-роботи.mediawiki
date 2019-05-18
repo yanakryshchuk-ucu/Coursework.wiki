@@ -52,4 +52,4 @@
 ----
 Діаграма класів:
 
-[[https://github.com/yanakryshchuk-ucu/Coursework/blob/master/diagram.png]]
+[[https://github.com/yanakryshchuk-ucu/Coursework/blob/master/classes-diagram.png]]
